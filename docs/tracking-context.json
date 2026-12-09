@@ -1,0 +1,10 @@
+{
+  "schema": "okf-producer-tracking.v1",
+  "handover": "docs/resume-work.md",
+  "indexes": [
+    "REPOSITORY_STATUS.md",
+    "CHANGELOG.md"
+  ],
+  "history": [],
+  "pinned": []
+}
