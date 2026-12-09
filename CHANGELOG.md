@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+This section tracks changes after 0.1.0.
+
 ## 0.1.0 — 9 December 2026
 
 - Published the first independent implementation profile and source-linked evidence bundle for the Vulnerabilities Data Standard.
