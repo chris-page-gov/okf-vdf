@@ -1,0 +1,89 @@
+[
+  {
+    "model": "concept",
+    "publisher_route": "https://www.digitalservicedesigner.com/dsdpublish/savvi-concept-model/1.0.2-baseline/",
+    "files": [
+      {
+        "path": "dot.txt",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-concept-model/1.0.2-baseline/dot.txt",
+        "bytes": 11593,
+        "sha256": "ccfa0c5430e741ba7c4a1e42d3d7113988e4835599cf4c3077bb796adc82d316"
+      },
+      {
+        "path": "dsd.json",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-concept-model/1.0.2-baseline/dsd.json",
+        "bytes": 380582,
+        "sha256": "56d124b19ede4e4980ef24454065d467c85d304ef9bd6222c6e2ba7aa1756a88"
+      },
+      {
+        "path": "conceptmodel.csv",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-concept-model/1.0.2-baseline/conceptmodel.csv",
+        "bytes": 3080,
+        "sha256": "ec356dd5956466f47da5e4bd82d465a478b6c168a7fc9b687c9ab1def260d6b9",
+        "nonempty_data_rows": 26,
+        "columns": [
+          "Concept",
+          "Label",
+          "Description",
+          "SuperConcepts"
+        ]
+      },
+      {
+        "path": "conceptmodel.ttl",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-concept-model/1.0.2-baseline/conceptmodel.ttl",
+        "bytes": 19673,
+        "sha256": "9ae4661ad70ed5683932cdd683b1f27978794860d19073330a4d8ff4edb459aa",
+        "rdf_triples": 484
+      }
+    ]
+  },
+  {
+    "model": "logical",
+    "publisher_route": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/",
+    "files": [
+      {
+        "path": "dot.txt",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/dot.txt",
+        "bytes": 25592,
+        "sha256": "907e1432f9390bc3786287fa0bd9ebd463b729fcc3e625c50a2cfe0d09453062"
+      },
+      {
+        "path": "dsd.json",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/dsd.json",
+        "bytes": 1276117,
+        "sha256": "130587c5c39fcfd5a54c4176a5903a0078d6535abcf5322429987d98f6aa3feb"
+      },
+      {
+        "path": "logicalmodel.csv",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/logicalmodel.csv",
+        "bytes": 2154,
+        "sha256": "846a462ad81e7d6ee1ecc0aad7545390306ed6c49bf2f2fae3378ffa2f033c0b",
+        "nonempty_data_rows": 64,
+        "columns": [
+          "Entity",
+          "Label",
+          "Description",
+          "AttributeName",
+          "DataType",
+          "Structure",
+          "Occurs",
+          "Required"
+        ]
+      },
+      {
+        "path": "logicalmodel.ttl",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/logicalmodel.ttl",
+        "bytes": 35994,
+        "sha256": "6effcf65efc5fcedcb65ade20e413e2acc5471e4a90a652533c196f1c817138d",
+        "rdf_triples": 717
+      },
+      {
+        "path": "SAVVI_Logical_Model.xsd",
+        "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/SAVVI_Logical_Model.xsd",
+        "bytes": 18210,
+        "sha256": "3858d11b800cf187e84089dc937592a86cc927103e6642c0d87e150d532f09bd",
+        "root_element": "{http://www.w3.org/2001/XMLSchema}schema"
+      }
+    ]
+  }
+]

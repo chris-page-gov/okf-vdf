@@ -7,8 +7,8 @@
     "name": "okf-vdf",
     "url": "https://github.com/chris-page-gov/okf-vdf",
     "role": "governed-producer",
-    "root_index": "README.md",
-    "lifecycle": "bootstrap"
+    "root_index": "source/index.md",
+    "lifecycle": "active"
   },
   "semantic_contract": {
     "path": "okf.semantic.json",
@@ -16,44 +16,48 @@
   },
   "source_families": [
     {
-      "id": "repository-foundations",
-      "label": "Repository foundations",
-      "description": "Authored bootstrap documentation awaiting domain review.",
-      "kind": "markdown-tree",
+      "id": "public-evidence",
+      "label": "Public vulnerability standards and research",
+      "description": "Original source-linked records, the government risk-factor workbook and hash inventories of publisher model exports.",
+      "kind": "mixed",
       "paths": [
         "source/**",
-        "README.md",
-        "REPOSITORY_STATUS.md"
+        "research/**"
       ],
       "formats": [
-        "text/markdown"
+        "text/markdown",
+        "application/json",
+        "application/vnd.oasis.opendocument.spreadsheet"
       ],
-      "origin": "authored",
-      "authority": "not-assessed",
+      "origin": "mixed",
+      "authority": "mixed",
       "snapshot_policy": "pinned-revision",
       "inventory": {
         "method": "pinned-source-register",
-        "manifest_path": "source/README.md",
+        "manifest_path": "research/source-register.json",
         "identity": [
           "relative-path",
           "source-identifier"
         ]
       },
       "rights": {
-        "status": "not-evaluated",
-        "evidence": []
+        "status": "mixed",
+        "evidence": [
+          "https://www.gov.uk/help/terms-conditions",
+          "https://github.com/iStandUK/SAVVI",
+          "https://github.com/iStandUK/ModelVisual"
+        ]
       },
       "sensitivity": {
-        "status": "not-assessed",
-        "assessment": "Domain content has not been admitted to the bootstrap.",
-        "evidence": []
+        "status": "public-no-personal-data",
+        "assessment": "The inputs describe standards and public programme evidence. No resident records are collected."
       },
       "extraction": {
         "mode": "none",
         "network_access": "prohibited",
         "command_ids": [],
         "limitations": [
-          "Acquisition and generation remain disabled."
+          "The public build uses reviewed local inputs."
         ]
       },
       "invalidates": [
@@ -61,7 +65,7 @@
         "documentation"
       ],
       "limitations": [
-        "Replace this family with reviewed domain inputs before enabling CI or publication."
+        "Edition-specific evidence and historical public repository provenance."
       ]
     }
   ],
@@ -70,17 +74,17 @@
       {
         "path": "source/**",
         "role": "content",
-        "source_family_id": "repository-foundations"
+        "source_family_id": "public-evidence"
       },
       {
         "path": "README.md",
         "role": "documentation",
-        "source_family_id": "repository-foundations"
+        "source_family_id": "public-evidence"
       },
       {
         "path": "REPOSITORY_STATUS.md",
         "role": "documentation",
-        "source_family_id": "repository-foundations"
+        "source_family_id": "public-evidence"
       },
       {
         "path": "CHANGELOG.md",
@@ -109,9 +113,134 @@
       {
         "path": "scripts/check_producer_tracking.py.lock",
         "role": "test"
+      },
+      {
+        "path": "research/**",
+        "role": "source-register"
+      },
+      {
+        "path": "profiles/**",
+        "role": "profile"
+      },
+      {
+        "path": "scripts/build_bundle.py",
+        "role": "generator"
+      },
+      {
+        "path": "scripts/check_taxonomy.py",
+        "role": "test"
+      },
+      {
+        "path": "scripts/verify.py",
+        "role": "test"
+      },
+      {
+        "path": "scripts/materialise_full_graph.py",
+        "role": "generator"
+      },
+      {
+        "path": "LICENSE_DECISIONS.md",
+        "role": "policy"
+      },
+      {
+        "path": "SECURITY.md",
+        "role": "policy"
+      },
+      {
+        "path": "scripts/check_reader.cjs",
+        "role": "test"
+      },
+      {
+        "path": "scripts/check_walkthrough.py",
+        "role": "test"
       }
     ],
-    "generated": []
+    "generated": [
+      {
+        "path": "generated/okf-bundle.yamlld",
+        "role": "semantic-yaml-ld",
+        "plane": "semantic",
+        "required": true,
+        "build_command_ids": [
+          "build-bundle"
+        ],
+        "check_command_ids": [
+          "verify-bundle"
+        ]
+      },
+      {
+        "path": "generated/okf-bundle.jsonld",
+        "role": "semantic-json-ld",
+        "plane": "semantic",
+        "required": true,
+        "build_command_ids": [
+          "build-bundle"
+        ],
+        "check_command_ids": [
+          "verify-bundle"
+        ]
+      },
+      {
+        "path": "generated/okf-relationships.json",
+        "role": "relationship-runtime",
+        "plane": "semantic",
+        "required": true,
+        "build_command_ids": [
+          "build-bundle"
+        ],
+        "check_command_ids": [
+          "verify-bundle"
+        ]
+      },
+      {
+        "path": "generated/okf-bundle.json",
+        "role": "explorer-runtime",
+        "plane": "semantic",
+        "required": true,
+        "build_command_ids": [
+          "build-bundle"
+        ],
+        "check_command_ids": [
+          "verify-bundle"
+        ]
+      },
+      {
+        "path": "generated/okf-bundle.nq",
+        "role": "other",
+        "plane": "semantic",
+        "required": true,
+        "build_command_ids": [
+          "build-bundle"
+        ],
+        "check_command_ids": [
+          "verify-bundle"
+        ]
+      },
+      {
+        "path": "generated/core-source-check.json",
+        "role": "validation-receipt",
+        "plane": "semantic",
+        "required": true,
+        "build_command_ids": [
+          "build-bundle"
+        ],
+        "check_command_ids": [
+          "verify-bundle"
+        ]
+      },
+      {
+        "path": "generated/manifest.json",
+        "role": "checksum-manifest",
+        "plane": "semantic",
+        "required": true,
+        "build_command_ids": [
+          "build-bundle"
+        ],
+        "check_command_ids": [
+          "verify-bundle"
+        ]
+      }
+    ]
   },
   "planes": [
     {
@@ -120,10 +249,12 @@
       "paths": [
         "source/**",
         "okf.semantic.json",
-        "okf.publication.json"
+        "okf.publication.json",
+        "research/**",
+        "profiles/**"
       ],
       "command_ids": [
-        "check-scaffold"
+        "check-whitespace"
       ]
     },
     {
@@ -140,15 +271,34 @@
         "scripts/check_producer_tracking.py.lock"
       ],
       "command_ids": [
-        "check-scaffold",
+        "check-whitespace",
         "check-tracking"
+      ]
+    },
+    {
+      "id": "semantic",
+      "depends_on": [
+        "source"
+      ],
+      "paths": [
+        "generated/**",
+        "scripts/build_bundle.py",
+        "scripts/check_taxonomy.py",
+        "scripts/verify.py",
+        "scripts/check_reader.cjs",
+        "scripts/check_walkthrough.py",
+        "scripts/materialise_full_graph.py"
+      ],
+      "command_ids": [
+        "build-bundle",
+        "verify-bundle"
       ]
     }
   ],
   "tooling": {
     "commands": [
       {
-        "id": "check-scaffold",
+        "id": "check-whitespace",
         "kind": "check",
         "planes": [
           "source",
@@ -173,6 +323,45 @@
         "network": "dependency-install",
         "mutates": "none",
         "timeout_minutes": 5
+      },
+      {
+        "id": "build-bundle",
+        "kind": "build",
+        "planes": [
+          "semantic"
+        ],
+        "command": "python scripts/build_bundle.py --explorer \"$EXPLORER\"",
+        "source": "README.md",
+        "review_status": "reviewed-local-guidance",
+        "network": "none",
+        "mutates": "generated-only",
+        "timeout_minutes": 10
+      },
+      {
+        "id": "verify-bundle",
+        "kind": "check",
+        "planes": [
+          "semantic"
+        ],
+        "command": "python scripts/verify.py --explorer \"$EXPLORER\"",
+        "source": "README.md",
+        "review_status": "reviewed-local-guidance",
+        "network": "none",
+        "mutates": "none",
+        "timeout_minutes": 10
+      },
+      {
+        "id": "verify-reader",
+        "kind": "verify",
+        "planes": [
+          "semantic"
+        ],
+        "command": "node scripts/check_reader.cjs \"$EXPLORER\" \"$READER_URL\"",
+        "source": "docs/acceptance.md",
+        "review_status": "reviewed-local-guidance",
+        "network": "bounded-read",
+        "mutates": "none",
+        "timeout_minutes": 5
       }
     ]
   },
@@ -185,7 +374,12 @@
       "okf.publication.json",
       "docs/**",
       "scripts/check_producer_tracking.py",
-      "scripts/check_producer_tracking.py.lock"
+      "scripts/check_producer_tracking.py.lock",
+      "research/**",
+      "profiles/**",
+      "scripts/**",
+      "LICENSE_DECISIONS.md",
+      "SECURITY.md"
     ],
     "documentation_paths": [
       "README.md",
@@ -194,13 +388,15 @@
       "docs/**"
     ],
     "changelog_path": "CHANGELOG.md",
-    "check_command_id": "check-scaffold",
+    "check_command_id": "verify-bundle",
     "dependency_update_policy": "assess-release-bound-bytes-no-blanket-exemption",
     "unknown_path_policy": "fail-closed"
   },
   "ci": {
-    "provider": "none",
-    "workflow_paths": [],
+    "provider": "github-actions",
+    "workflow_paths": [
+      ".github/workflows/okf-ci.yml"
+    ],
     "impact_routing": "not-applicable",
     "parallelism": "not-applicable",
     "unknown_path_policy": "not-applicable",
@@ -222,28 +418,54 @@
     }
   },
   "publication": {
-    "mode": "none",
-    "scope": "unpublished",
+    "mode": "manual",
+    "scope": "public-release",
     "authority": {
-      "decision": "Publication is disabled until repository and domain review.",
+      "decision": "The owner authorised publication through a protected pull request on 9 December 2026.",
       "evidence_paths": [
-        "REPOSITORY_STATUS.md"
+        "REPOSITORY_STATUS.md",
+        "LICENSE_DECISIONS.md"
       ]
     },
     "candidate_policy": "promote-exact-assured-bytes-without-rebuild",
-    "targets": []
+    "targets": [
+      {
+        "id": "github",
+        "kind": "other",
+        "workflow_path": ".github/workflows/okf-ci.yml",
+        "public_base_url": "https://github.com/chris-page-gov/okf-vdf",
+        "exact_commit_required": true,
+        "promote_without_rebuild": true
+      }
+    ]
   },
   "verification": {
-    "required": false,
-    "browser": "not-applicable",
-    "exact_commit_required": false,
-    "identity_checks": [],
-    "journeys": [],
-    "console_policy": "not-applicable",
-    "command_ids": []
+    "required": true,
+    "browser": "real-browser",
+    "exact_commit_required": true,
+    "identity_checks": [
+      "commit",
+      "sha256",
+      "record-count",
+      "route"
+    ],
+    "journeys": [
+      {
+        "id": "walkthrough",
+        "url": "https://chris-page-gov.github.io/okf-explorer/explore/?bundle=https%3A%2F%2Fraw.githubusercontent.com%2Fchris-page-gov%2Fokf-vdf%2Fv0.1.0%2Fgenerated%2Fokf-bundle.json#walkthrough.md",
+        "expected_identity": "Reader response has the manifest SHA-256 and the expected 126 records.",
+        "steps": [
+          "Load the worked question and check the government sources.",
+          "Inspect Under 16 and exercise the historical GitHub filter, reload, reset and empty search."
+        ]
+      }
+    ],
+    "console_policy": "no-errors",
+    "command_ids": [
+      "verify-reader"
+    ]
   },
   "limitations": [
-    "The placeholder repository URL, source family and command set must be replaced during review.",
-    "A schema-valid bootstrap does not authorise acquisition, generation, CI or publication."
+    "The published evidence bundle has a bounded source inventory. The upstream Turtle text has separate reuse terms. See LICENSE_DECISIONS.md."
   ]
 }

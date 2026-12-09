@@ -1,8 +1,7 @@
 # Licensing decisions
 
-No licence is inferred by this bootstrap. Record separately:
+The public repository distributes original explanations, factual inventories, SHA-256 digests and source references. No separate general reuse licence has been selected for the original editorial content. The MIT notice accompanies code taken from OKF Explorer. The vendored Explorer profile and documentation retain the upstream terms. [Explorer licence](https://github.com/chris-page-gov/okf-explorer/blob/5d8fc2e397ec6ed08692c3bc6294e92d731b0b4b/LICENSE.md) · [MIT notice](LICENSE-CODE.md)
 
-- the licence for repository-authored code and documentation;
-- the rights basis for every acquired source family;
-- redistribution constraints for snapshots and generated projections; and
-- the reviewer and evidence for each decision.
+Contains public sector information licensed under the Open Government Licence v3.0. The risk-factor workbook, labels, definitions and explicit hierarchy are attributed to the UK government publication *Taxonomy of Vulnerability Risk Factors*, 30 June 2026. The workbook is retained to make the mapping independently checkable. Individual pages identify the source and worksheet row. Third-party material and publisher exclusions retain their own terms. [Source publication](https://www.gov.uk/government/publications/taxonomy-of-vulnerability-risk-factors) · [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
+
+Neither historical iStandUK GitHub repository declares a licence. The publisher’s external Turtle downloads do not identify a redistribution licence and the Open Data Institute catalogue records the SAVVI licence as unknown. The repository provides links, digests and an independently written full-graph materialiser. It excludes verbatim copies of those graphs, diagrams, software and CSVs. Model names, identifiers and version strings are preserved as published. [iStandUK/SAVVI](https://github.com/iStandUK/SAVVI) · [iStandUK/ModelVisual](https://github.com/iStandUK/ModelVisual) · [ODI Standards Hub](https://theodi.org/standards-hub/data-standards/savvi-scalable-approach-to-vulnerability-via-interoperability/)

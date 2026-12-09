@@ -1,0 +1,1212 @@
+$schema: https://chris-page-gov.github.io/okf-explorer/profile/authoring/v2/domain-profile.schema.json
+schema: okf-domain-profile.v2
+profile_id: urn:okf-domain-profile:uk-gov-vulnerabilities-data-standard:v2
+version: '1'
+status: reviewed
+prepared_at: '2026-12-09T15:20:00Z'
+research_cutoff: '2026-12-09'
+title: UK GOV.UK Vulnerabilities Data Standard alpha and SAVVI historical evidence
+description: A source-linked public evidence bundle describing the GOV.UK alpha model publications and their
+  relationship to SAVVI materials, with historic GitHub evidence kept clearly dated and rights-limited.
+repository_lifecycle:
+  classification: empty-new
+  bootstrap_status: adopted-reviewed
+  bootstrap_evidence:
+  - README.md
+  - REPOSITORY_STATUS.md
+  initial_commit_policy: Initialised main at cb2f1a0169c6c8152458727eed9c2b8bbf29493b.
+  default_branch: main
+  feature_branch_policy: Use a feature branch and reviewed pull request for controlled changes.
+  required_checks:
+  - Domain profile validation
+  - Deterministic bundle build and repository verifier
+  - Actual Explorer consumer acceptance and source-linked walkthrough
+  ci_state: enabled-required
+  source_paths:
+  - source/
+  generated_paths:
+  - generated/
+  remote_policy: The owner authorised public GitHub publication through a protected pull request.
+  handoff: See REPOSITORY_STATUS.md and the release acceptance evidence.
+intent:
+  problem: Make the public GOV.UK alpha publications and historical SAVVI source evidence discoverable with their
+    distinct authority, chronology and reuse limits visible.
+  desired_outcomes:
+  - Users can trace each statement to an observed public source.
+  - Users can distinguish the GOV.UK 2026 alpha publications from the 2021 SAVVI GitHub snapshot.
+  non_goals:
+  - This evidence bundle is not a replacement for GOV.UK publications or the SAVVI playbook.
+  - It does not establish legal authority to share personal data, determine vulnerability, or validate a risk-scoring
+    method.
+  target_okf_version: '0.3'
+  risk_level: high
+input_snapshot:
+  locations:
+  - research/source-register.json
+  - research/model-downloads.json
+  - research/github-inventory.json
+  - GOV.UK alpha publications and taxonomy download
+  - pinned iStandUK/SAVVI repository and Concept/Logical model baselines
+  - source/
+  snapshot_id: public-source-review-2026-12-09
+  inventory_sha256: f4680f00bb2ce5f023a2ee5c982d94633dfd58d36a1606d2794e1deea89cd1e0
+  item_count: 32
+  byte_count: 13213
+  sampling_method: Reviewed 32 curated citations and their acquired publisher artefacts. Authored source represents 26
+    concept records, 16 distinct Logical Model OWL/RDFS classes (17 publisher JSON rows, with Place twice), 53 risk
+    factors and 12 categories. Source register hash is recorded in inventory_sha256.
+  exclusions:
+  - No resident-level data or personal case records
+  - No inference of eligibility, vulnerability status or risk score
+  - No claim that the 32 curated citations exhaust the subject domain or all possible SAVVI artefacts
+collection_profile:
+  document_families:
+  - GOV.UK alpha publications and taxonomy
+  - Publisher Concept and Logical Model baseline files
+  - SAVVI playbook and implementation references
+  - Historical iStandUK/SAVVI and ModelVisual GitHub evidence
+  formats:
+  - HTML
+  - PDF
+  - ODS
+  - CSV
+  - JSON
+  - RDF/Turtle
+  - XSD
+  - Markdown
+  languages:
+  - en-GB
+  date_ranges:
+  - '2021-02-11'
+  - 2026-06-30/2026-07-08
+  representation_relationships:
+  - GOV.UK HTML/PDF publication representations
+  - GOV.UK model descriptions and listed machine-readable formats
+  duplicate_policy: Keep publication pages and fixed document editions distinguishable; no deduplication claim.
+  extraction_constraints:
+  - GOV.UK pages are current pages, not immutable edition snapshots.
+  - Historical SAVVI repository has no declared licence; linked CSVs are cited for provenance, not copied.
+  sensitivity_findings:
+  - No personal data admitted. The subject concerns potentially sensitive vulnerability and risk information.
+scope:
+  record_definition: One source publication, programme page, or immutable public repository artefact recorded with its
+    source identity and observed role.
+  included:
+  - The 32 curated source register entries and downloaded model artefacts identified in research/model-downloads.json.
+  - GOV.UK taxonomy representation of 53 risk factors and 12 categories.
+  - Concept model with 26 concepts and Logical Model with 16 distinct OWL/RDFS classes.
+  - Historical GitHub evidence pinned by commit; logical publisher JSON contains 17 entity rows, including two rows
+    labelled Place.
+  excluded:
+  - Private or non-GitHub material
+  - Resident-level or casework data
+  - Unverified field-level mappings between the 2021 repository and 2026 alpha
+  boundary_status: partial
+  denominators:
+  - id: DENOM-REGISTER
+    description: Curated entries in the final source register.
+    value: 32
+    as_of: '2026-12-09'
+    basis: Count of research/source-register.json entries.
+    evidence_refs:
+    - EV-ODS
+  - id: DENOM-RISK-FACTORS
+    description: Risk-factor labels in the inspected GOV.UK ODS.
+    value: 53
+    as_of: '2026-12-09'
+    basis: Publisher ODS SHA-256 eff90bc45c81f32c6392a5ead670247781821faae5af96ca5b19483723610519.
+    evidence_refs:
+    - EV-ODS
+  - id: DENOM-RISK-CATEGORIES
+    description: Risk-factor categories in the inspected GOV.UK ODS.
+    value: 12
+    as_of: '2026-12-09'
+    basis: Publisher ODS SHA-256 eff90bc45c81f32c6392a5ead670247781821faae5af96ca5b19483723610519.
+    evidence_refs:
+    - EV-ODS
+  unexplained_omissions:
+  - Source-register count is a curated denominator, not an exhaustive source universe.
+  - Logical publisher JSON has 17 entity rows but 16 distinct OWL/RDFS classes because Place is listed twice.
+  - No row-by-row equivalence claim between historic SAVVI CSV and 2026 GOV.UK alpha.
+  snapshot_policy: snapshot-bounded
+authority_model:
+  source_authorities:
+  - GOV.UK and named government publishers are authoritative for the content of their publications.
+  - iStandUK is authoritative for its repository and programme statements.
+  semantic_authorities:
+  - Use source-native definitions and distinguish the alpha model from historical SAVVI artefacts.
+  operational_authorities:
+  - Repository source Markdown is authored; generated JSON/YAML-LD/JSON-LD and relationship/manifest files are derived.
+  decision_authorities:
+  - Repository owner must approve rights, scope and release decisions.
+claims:
+- id: CLAIM-001
+  statement: The GOV.UK alpha model presents 26 Concept Model terms and 16 distinct Logical Model OWL/RDFS classes; the
+    publisher logical JSON has 17 entity rows including two named Place. The Logical Model is an extensible
+    interoperability menu, not a data-at-rest schema.
+  claim_status: observed
+  workflow_status: verified
+  derivation: expert-asserted
+  authority: GOV.UK Data Models for Vulnerability publication
+  confidence:
+    level: high
+    score:
+    calibrated: false
+    method: Direct page review
+    basis:
+    - EV-GOVUK-MODEL
+    - EV-ODS
+    limitations:
+    - Current GOV.UK HTML is not an immutable content snapshot.
+  evidence_refs:
+  - EV-GOVUK-MODEL
+  - EV-ODS
+  decision_refs: []
+  gap_refs:
+  - GAP-DIFF
+- id: CLAIM-002
+  statement: The iStandUK/SAVVI GitHub evidence is historical and commit-pinned; it provides provenance and comparison
+    material but does not establish equivalence with the 2026 alpha.
+  claim_status: observed
+  workflow_status: verified
+  derivation: expert-asserted
+  authority: Pinned public GitHub tree and repository metadata
+  confidence:
+    level: high
+    score:
+    calibrated: false
+    method: Pinned tree and metadata inspection as recorded in research/sources.md
+    basis:
+    - EV-SAVVI-TREE
+    limitations:
+    - Public organisation inventory does not establish that no other/private artefact exists.
+  evidence_refs:
+  - EV-SAVVI-TREE
+  decision_refs: []
+  gap_refs:
+  - GAP-DIFF
+sources:
+- id: SRC-GOVUK
+  title: GOV.UK Vulnerabilities Data Standard alpha publications
+  owner: Government Digital Service, DSIT and DCMS
+  authority_role: authoritative
+  url: https://www.gov.uk/government/collections/vulnerabilities-data-standard-alpha-release
+  access_status: verified-working
+  access_tested_at: '2026-12-09T15:15:00Z'
+  source_families:
+  - Government alpha guidance
+  - Data models
+  access_methods:
+  - Public GOV.UK HTML and linked PDF
+  formats:
+  - HTML
+  - PDF
+  schemas: []
+  identifier_model: GOV.UK publication URLs; publication pages may change over time.
+  version_model: Alpha publication and model revision history as stated by GOV.UK.
+  update_cadence: Unknown; recheck before each release.
+  coverage: Selected GOV.UK collection and Data Models publication routes; not every referenced artefact acquired.
+  known_omissions:
+  - Immutable content hashes for GOV.UK HTML pages.
+  acquisition_method: Public page review recorded in research/sources.md.
+  rights_ref: RIGHT-GOVUK
+  freshness_policy: Recheck GOV.UK publication pages and edition links before release.
+  evidence_refs:
+  - EV-GOVUK-MODEL
+- id: SRC-SAVVI
+  title: iStandUK/SAVVI historical public repository
+  owner: iStandUK
+  authority_role: official-reference
+  url: https://github.com/iStandUK/SAVVI/tree/48bbf1d8f4b68ab705cc0896372f820ac942c1ca
+  access_status: verified-working
+  access_tested_at: '2026-12-09T15:15:00Z'
+  source_families:
+  - Repository metadata
+  - CSV model artefacts
+  access_methods:
+  - Public GitHub tree at immutable commit
+  formats:
+  - CSV
+  - Markdown
+  schemas: []
+  identifier_model: GitHub repository path and immutable commit SHA.
+  version_model: Pinned commit 48bbf1d8f4b68ab705cc0896372f820ac942c1ca.
+  update_cadence: Historical snapshot; repository metadata recorded last push 11 February 2021.
+  coverage: Pinned tree and selected CSV links; no exhaustive owner inventory.
+  known_omissions:
+  - No licence declared in repository metadata.
+  - No row-by-row semantic diff.
+  acquisition_method: Public GitHub tree and selected linked file review; no CSV content republished.
+  rights_ref: RIGHT-SAVVI
+  freshness_policy: Keep pinned commit as historical evidence; do not present it as current.
+  evidence_refs:
+  - EV-SAVVI-TREE
+users:
+- id: USER-RESEARCHER
+  role: Public-sector data standards researcher
+  context: Comparing a government alpha publication with its SAVVI provenance and implementation context.
+  authority_requirement: Need source dates, roles and rights caveats beside each claim.
+  accessibility_language_needs:
+  - Plain English; en-GB.
+  needs:
+  - Find source publications and understand how the historical SAVVI evidence relates.
+  risks:
+  - Treating old GitHub artefacts as the current alpha standard.
+  - Treating a model as permission to share personal data or a validated classifier.
+  evidence_refs:
+  - EV-GOVUK-MODEL
+  - EV-SAVVI-TREE
+tasks:
+- id: TASK-SOURCE-TRACE
+  user_ids:
+  - USER-RESEARCHER
+  goal: Trace the under-16 risk-factor hierarchy and identify what additional evidence a referral requires.
+  context: Source-linked walkthrough using the taxonomy and model stages.
+  authority_requirement: Every substantive statement must identify its source and temporal role.
+  required_evidence:
+  - Pinned ODS taxonomy, source concept and model-stage citations.
+  freshness_tolerance: Recheck mutable GOV.UK pages before release; GitHub historical evidence stays pinned.
+  likely_confusions:
+  - Treating taxonomy hierarchy as a person-level inference.
+  - Treating an age risk factor as proof of referral eligibility.
+  consequences_of_error:
+  - A reader may infer vulnerability, need or eligibility without supporting evidence.
+  hard_failures:
+  - Inferring under 16 from under 21.
+  - Claiming a risk factor alone justifies referral or disclosure.
+  success: Reader can state the narrower-to-broader taxonomy relations and identify the purpose, assessment, need,
+    service and governance evidence required.
+terminology:
+- id: TERM-VULNERABILITY
+  preferred_label: Vulnerability
+  definition: The increased risk of a poor outcome, as defined in the GOV.UK model publication.
+  source_scope: GOV.UK Data Models for Vulnerability
+  language: en-GB
+  owner: GOV.UK publishers
+  variants:
+  - Vulnerability
+  confusable_terms:
+  - Vulnerable person
+  mapping_status: source-native-only
+  evidence_refs:
+  - EV-GOVUK-MODEL
+- id: TERM-LOGICAL-MODEL
+  preferred_label: Logical Model
+  definition: A menu of structures for transacting data for interoperability; the publication says it is not intended
+    for data at rest.
+  source_scope: GOV.UK Data Models for Vulnerability
+  language: en-GB
+  owner: GOV.UK publishers
+  variants: []
+  confusable_terms:
+  - Physical Model
+  mapping_status: source-native-only
+  evidence_refs:
+  - EV-GOVUK-MODEL
+semantic_model:
+  entity_types:
+  - id: TYPE-PUBLICATION
+    label: Source publication or repository artefact
+    source_native_type: publication, page, repository tree or CSV artefact
+    proposed_class: Source-described research entity; no domain ontology commitment.
+    identity_key: Canonical GOV.UK URL or GitHub repository path plus pinned commit.
+    version_key: Publication edition or immutable Git commit where available.
+    required_properties:
+    - Title
+    - Source URL
+    - Publisher/owner
+    - Observed date or pinned version
+    - Evidence role
+    optional_properties:
+    - Rights status
+    - Format
+    - Known omissions
+    examples:
+    - GOV.UK Data Models for Vulnerability
+    - iStandUK/SAVVI pinned tree
+    excluded_conflations:
+    - A GOV.UK page and a PDF representation are related representations, not automatically identical records.
+    - The historical SAVVI repository is not the current alpha publication.
+    task_refs:
+    - TASK-SOURCE-TRACE
+    evidence_refs:
+    - EV-GOVUK-MODEL
+    - EV-SAVVI-TREE
+  identifier_schemes:
+  - id: IDSCHEME-SOURCE
+    issuer: GOV.UK / GitHub
+    syntax: HTTP URL; for GitHub historical evidence include full commit SHA in path.
+    scope: Public source publications and repository artefacts
+    persistence: GOV.UK routes may update; Git commit routes are immutable identifiers.
+    normalization: Retain exact source URL and pinned commit.
+    collision_policy: Do not merge records based only on title or similar URL.
+    uri_policy: Use repository-local identifiers for generated entities; preserve external source URLs as provenance.
+    equivalence_policy: A shared subject does not establish identity or version equivalence.
+    evidence_refs:
+    - EV-GOVUK-MODEL
+    - EV-SAVVI-TREE
+  identifier_policy:
+    native_identifier_rule: Preserve source URL and immutable Git commit where present.
+    route_rule: Use stable repository routes with source identifier retained.
+    iri_rule: Use local repository namespace until approved permanent namespace exists.
+    collision_rule: Fail closed on collisions.
+    redirect_rule: Record any route change explicitly.
+  relationship_types: []
+  temporal_model:
+    distinctions:
+    - Publication date
+    - Page update date
+    - Git commit
+    - Observation date
+    - Bundle generation time
+    version_semantics: Use GOV.UK revision details and Git commit SHA only where stated; otherwise version unknown.
+    freshness_semantics: Record observation time and recheck mutable pages at release.
+  equivalence_policy: Do not infer equivalence from shared terminology or programme lineage.
+  prohibited_inferences:
+  - Do not infer current status from a historical repository.
+  - Do not infer licence or reuse permission from public accessibility.
+  - Do not infer lawful basis or fitness for automated decisions from an interoperability model.
+semantic_linking:
+  objective: Provide source links and clearly qualified lineage claims for source-trace tasks.
+  local_iri_policy: Assign stable local identifiers and retain exact source URLs.
+  external_link_policy: Link only to source pages and immutable GitHub paths that were reviewed.
+  mapping_policy: Describe lineage in prose; do not assert field-level equivalence without a reviewed diff.
+  eligible_entity_denominators:
+  - id: DENOM-REVIEWED-SOURCES
+    entity_type: TYPE-PUBLICATION
+    eligibility_rule: Each of the thirteen listed source-register entries is in scope as a source reference.
+    eligible_count: 32
+    candidate_ids:
+    - govuk-alpha
+    - govuk-model
+    - govuk-model-html
+    - govuk-model-pdf
+    - savvi-playbook
+    - istanduk-overview
+    - savvi-tree
+    - savvi-concept-csv
+    - savvi-logical-csv
+    - savvi-usecases-csv
+    - local-digital
+    - mhclg-pilot
+    - improvement-service
+    - collection
+    - taxonomy
+    - taxonomy-ods
+    - taxonomy-governance
+    - working-group
+    - standards
+    - playbook
+    - dictionary
+    - physical
+    - cases
+    - concept-baseline
+    - concept-ttl
+    - logical-baseline
+    - logical-ttl
+    - logical-xsd
+    - modelvisual
+    - modelvisual-runner
+    - istand
+    - interview
+    candidate_list_sha256: 704528027503be89694e3e6cdbf0e86feff2ba27bdd35348e450cc8a41a724c2
+    source_snapshot_id: public-source-review-2026-12-09
+    evidence_refs:
+    - EV-SAVVI-TREE
+    - EV-ODS
+    minimum_coverage_percent: 100
+    exclusions: []
+  link_sets:
+  - id: LINKSET-RESEARCH-LINEAGE
+    label: Reviewed source citations; no semantic mapping asserted
+    predicate_iri: http://purl.org/dc/terms/source
+    target_namespace: https://www.gov.uk/government/
+    mapping_relation: domain-relationship
+    authority: Each cited source publisher is authority for its own page; lineage is asserted only where explicitly
+      described by GOV.UK.
+    evidence_rule: Keep exact source URL and immutable Git commit where applicable; do not infer field equivalence.
+    task_refs:
+    - TASK-SOURCE-TRACE
+    denominator_ref: DENOM-REVIEWED-SOURCES
+    coverage_result_sha256: 93bc0940928358041908aa434d446943d4c8e46f5d0439f47d8f5f5541d140cb
+    coverage_result:
+      eligible_count: 32
+      linked_count: 0
+      linked_candidate_ids: []
+      linked_assertion_count: 0
+      link_assertions: []
+      unresolved_count: 32
+      unresolved_candidate_ids:
+      - govuk-alpha
+      - govuk-model
+      - govuk-model-html
+      - govuk-model-pdf
+      - savvi-playbook
+      - istanduk-overview
+      - savvi-tree
+      - savvi-concept-csv
+      - savvi-logical-csv
+      - savvi-usecases-csv
+      - local-digital
+      - mhclg-pilot
+      - improvement-service
+      - collection
+      - taxonomy
+      - taxonomy-ods
+      - taxonomy-governance
+      - working-group
+      - standards
+      - playbook
+      - dictionary
+      - physical
+      - cases
+      - concept-baseline
+      - concept-ttl
+      - logical-baseline
+      - logical-ttl
+      - logical-xsd
+      - modelvisual
+      - modelvisual-runner
+      - istand
+      - interview
+      excluded_count: 0
+      exclusion_results: []
+      conflicting_count: 0
+      conflicting_candidate_ids: []
+      achieved_coverage_percent: 0
+      dereference:
+        attempted_count: 0
+        succeeded_count: 0
+        failed_count: 0
+        method: No link assertion emitted; URLs remain citations rather than semantic mappings.
+        results: []
+      observed_at: '2026-12-09T15:15:00Z'
+      freshness_policy:
+        maximum_age_days: 30
+        clock: profile-prepared-at
+        stale_result_action: fail-closed
+      freshness_status: current
+      evidence_refs:
+      - EV-SAVVI-TREE
+      - EV-ODS
+  prohibited_shortcuts:
+  - Do not infer identity or semantic equivalence from shared labels or lineage.
+presentation_contract:
+  default_language: en-GB
+  label_priority:
+  - Reviewed source-native preferred label
+  - Reviewed domain-profile preferred label
+  - Deterministic editorial display label with explicit derivation
+  - Visible missing-label defect; expose the identifier only through inspection
+  graph_reachable_label_rule: Every graph-reachable entity must have a concise human label, language and label authority
+    available without full-record hydration.
+  identifier_fallback: debug-only
+  compact_label_index:
+    schema: okf-explorer-endpoint-label-index.v1
+    descriptor_entrypoint: endpoint_labels
+    manifest_index: endpoint_labels
+    path: data/labels/index.json
+    snapshot_bound: true
+    integrity_bound: true
+    missing_label_display: Missing label
+  relationship_display_rule: Predicates must read naturally in context and semantic/compatibility projections must not
+    create unexplained duplicate edges.
+  citizen_checks:
+  - No default label in Reader, Graph, Links, Facets, Type, Timeline, Resources, Map or Narrative may expose a
+    configured opaque identifier pattern.
+  - A novice must be able to answer each selected competency question without interpreting internal repository
+    vocabulary.
+  domain_facets:
+    definitions:
+    - key: source_family
+      label: Source family
+      description: Groups each record by its first cited source.
+      user_question: Is this a GOV.UK alpha source or historical SAVVI evidence?
+      task_refs:
+      - TASK-SOURCE-TRACE
+      value_path:
+      - learning_facets
+      - source_family
+      cardinality: single
+      vocabulary: closed
+      allowed_values:
+      - Government alpha
+      - SAVVI model baseline
+      - Historical GitHub
+      - Programme account
+      - Council implementation
+      - Not recorded
+      examples:
+      - Government alpha
+      - Historical GitHub
+      missing_value: Not recorded
+    - key: evidence_role
+      label: Evidence role
+      description: Shows the role a source plays in this research bundle.
+      user_question: What role does this source play?
+      task_refs:
+      - TASK-SOURCE-TRACE
+      value_path:
+      - learning_facets
+      - evidence_role
+      cardinality: single
+      vocabulary: source-declared
+      allowed_values: []
+      examples:
+      - Publication
+      - Historical repository
+      missing_value: Not recorded
+    record_path:
+    - nodes
+    declaration_path:
+    - meta
+    - learning_presentation
+    - facets
+    emitted_counts_required: false
+    counts_path:
+    - facets
+    validation_refs:
+    - VAL-SOURCE-TRACE
+    browser_checks:
+    - labelled-values-and-counts
+    - keep-and-reset
+    - empty-state
+    - reload-restores-selection
+    acceptance_cases:
+    - key: programme-account
+      kind: single-value
+      selection:
+        source_family:
+        - Programme account
+      expected_record_ids:
+      - programme.md
+    - key: historic-github
+      kind: single-value
+      selection:
+        source_family:
+        - Historical GitHub
+      expected_record_ids: &id001
+      - historical-modelvisual.md
+      - historical-savvi.md
+    - key: source-family-or
+      kind: or-within-facet
+      selection:
+        source_family:
+        - Council implementation
+        - Historical GitHub
+      expected_record_ids:
+      - historical-modelvisual.md
+      - historical-savvi.md
+      - implementation.md
+    - key: source-role-and-family
+      kind: and-across-facets
+      selection:
+        source_family:
+        - Historical GitHub
+        evidence_role:
+        - Historical repository
+      expected_record_ids: *id001
+    - key: no-match
+      kind: no-match
+      selection:
+        source_family:
+        - Government alpha
+        evidence_role:
+        - Historical repository
+      expected_record_ids: []
+    consumer_adapter: explorer-small-learning-v1
+    consumer_ref: CONSUMER-001
+exploratory_publication:
+  enabled: false
+  descriptor_schema: okf-exploratory-publication.v1
+  publication_state: exploratory
+  publisher:
+    name: Independent research bundle
+    url: https://github.com/chris-page-gov/okf-vdf
+    authority_status: independent-research
+  banner:
+    label: Exploratory
+    message: This is an incomplete research view, not an authoritative service or released data product. Content and
+      links may change. Check the cited official source before making a decision.
+    feedback_url: https://github.com/chris-page-gov/okf-vdf/issues
+    preserve_route: true
+  indexing_policy: noindex
+  snapshot_bound: true
+  plane_root_bound: true
+  invalid_contract_policy: explicit-warning-and-noindex
+  snapshot_policy: Every shared iteration receives an immutable snapshot identifier and retains the applicable plane
+    roots.
+  limitations:
+  - Source coverage, labels and semantic mappings remain subject to review.
+  permitted_claims:
+  - The named snapshot is available for bounded research and feedback.
+  prohibited_claims:
+  - Do not claim production approval, completeness, official endorsement or release conformance.
+  promotion_rule: Owner review creates a fresh candidate; exploratory bytes are never silently relabelled as a release
+    candidate.
+standards:
+- id: STD-OKF-03
+  title: Open Knowledge Format
+  version: 0.3; see repository version-specific pins in central OKF standards register
+  publication_status: Repository specification
+  canonical_url: https://github.com/chris-page-gov/okf-explorer/blob/main/docs/okf-standards.md
+  applicability: normative
+  scope: Portable Markdown bundle core.
+  terms_adopted:
+  - type
+  - generated
+  - sources
+  - verified
+  - status
+  - stale_after
+  supported_source_fields:
+  - Source-native identifiers and metadata are preserved in additive fields.
+  mappings: []
+  unmet_requirements: []
+  semantic_conflicts: []
+  conformance_artifact: An OKF 0.3 Markdown tree.
+  validation: Validate reserved files and every non-reserved concept against OKF 0.3.
+  licence: See the upstream repository.
+  retrieved_at: '2026-12-09T15:15:00Z'
+  evidence_refs:
+  - EV-OKF-REGISTER
+rights_access_privacy:
+- id: RIGHT-GOVUK
+  layer: GOV.UK publication content and metadata
+  operation: Link and describe; any copied content subject to OGL v3.0 and third-party exceptions.
+  status: conditional
+  basis: GOV.UK publication licence statement; verify per source.
+  licence: Open Government Licence v3.0 except where otherwise stated
+  attribution: Attribute the named GOV.UK publishers and source publication.
+  third_party_terms: Third-party copyright exceptions may apply.
+  access_constraint: Link to source; do not assume all linked assets are reusable.
+  mitigation: Retain source-specific rights note and verify before reproducing content.
+  owner: Repository owner
+  evidence_refs:
+  - EV-GOVUK-MODEL
+- id: RIGHT-SAVVI
+  layer: iStandUK/SAVVI repository and CSV artefacts
+  operation: Inspect and link only; do not republish or adapt CSV content absent permission.
+  status: unknown
+  basis: GitHub repository metadata declares no licence.
+  licence: No licence declared
+  attribution: Identify iStandUK and pinned commit.
+  third_party_terms: Unknown.
+  access_constraint: Public availability is not reuse permission.
+  mitigation: Link to immutable upstream files and seek rights review before copying.
+  owner: Repository owner
+  evidence_refs:
+  - EV-SAVVI-TREE
+architecture:
+  profile_level: minimal-okf
+  bundle_shape: small-markdown
+  canonical_authoring: markdown
+  generated_representations:
+  - okf-small-bundle
+  - yaml-ld
+  - json-ld
+  refresh_strategy: Recheck mutable GOV.UK and programme sources at a new observation date; preserve pinned historical
+    GitHub evidence.
+  namespace_strategy: Repository-controlled local identifiers pending an approved permanent namespace.
+  scale_assumptions: The first edition has 126 source records and 194 evidence-bearing assertions.
+consumer_contract:
+  inventory:
+  - id: CONSUMER-001
+    title: OKF Explorer 0.9.2
+    kind: viewer
+    version_or_digest: OKF Explorer 0.9.2; built app tree SHA-256
+      7f15a9776a42e3fe4a139fe026a523a2b3975f5107eabeb44f9e7b8b6cd8bba6
+    source: https://github.com/chris-page-gov/okf-explorer
+    interfaces:
+    - okf-small-bundle
+    - public deep links
+    execution: Load the generated bundle in the pinned browser application and follow the source-linked record.
+    required_for_release: true
+    deep_link_required: true
+    evidence_refs:
+    - EV-GOVUK-MODEL
+    executable_identity:
+      package: '@okf/explorer'
+      version: 0.9.2
+      commit: 5d8fc2e397ec6ed08692c3bc6294e92d731b0b4b
+      lock_sha256: 6cb3ac16e53257534391dd0689b06dc97b65668560324233a708ac37b754fad3
+      command: node scripts/check_reader.cjs "$EXPLORER" "$READER_URL"
+  lock:
+    path: research/consumer-lock.json
+    sha256: b9b22d4d17a777664c4f02f26567613517662cdf5bbbd76f6c0990a04fda5abd
+    consumer_ids:
+    - CONSUMER-001
+    update_policy: Record exact consumer version, source commit, app build manifest tree digest and pnpm lock digest;
+      update the local lock and profile together.
+  dependency_graph:
+    nodes:
+    - id: NODE-PRODUCER
+      kind: producer
+      label: Repository bundle builder
+      location: scripts/build_bundle.py
+    - id: NODE-CONTROL
+      kind: plane
+      label: Generated manifest
+      location: generated/manifest.json
+      plane_ref: PLANE-CONTROL
+    - id: NODE-DATA
+      kind: plane
+      label: Generated OKF bundle
+      location: generated/okf-bundle.json
+      plane_ref: PLANE-DATA
+    - id: NODE-PRESENTATION
+      kind: plane
+      label: Authored source walkthrough
+      location: source/
+      plane_ref: PLANE-PRESENTATION
+    - id: NODE-CONSUMER
+      kind: consumer
+      label: OKF Explorer 0.9.2
+      location: research/consumer-lock.json
+      consumer_ref: CONSUMER-001
+    - id: NODE-PUBLIC-ROUTE
+      kind: public-route
+      label: Versioned public reader bundle
+      location: https://raw.githubusercontent.com/chris-page-gov/okf-vdf/v0.1.0/generated/okf-bundle.json
+      consumer_ref: CONSUMER-001
+    edges:
+    - id: EDGE-PRODUCER-CONTROL
+      from_node: NODE-PRODUCER
+      to_node: NODE-CONTROL
+      contract: Candidate release dependency; verify against the selected consumer and generated artefacts.
+      change_impacts:
+      - Changes to this input require rerunning the dependent validation after the consumer contract is pinned.
+      affected_plane_refs:
+      - PLANE-CONTROL
+      - PLANE-PRESENTATION
+      validation_refs:
+      - VAL-CONSUMER
+    - id: EDGE-PRODUCER-DATA
+      from_node: NODE-PRODUCER
+      to_node: NODE-DATA
+      contract: Candidate release dependency; verify against the selected consumer and generated artefacts.
+      change_impacts:
+      - Changes to this input require rerunning the dependent validation after the consumer contract is pinned.
+      affected_plane_refs:
+      - PLANE-DATA
+      - PLANE-PRESENTATION
+      validation_refs:
+      - VAL-PROFILE
+      - VAL-CONSUMER
+    - id: EDGE-PRODUCER-PRESENTATION
+      from_node: NODE-PRODUCER
+      to_node: NODE-PRESENTATION
+      contract: Candidate release dependency; verify against the selected consumer and generated artefacts.
+      change_impacts:
+      - Changes to this input require rerunning the dependent validation after the consumer contract is pinned.
+      affected_plane_refs:
+      - PLANE-PRESENTATION
+      validation_refs:
+      - VAL-DEPLOY-001
+    - id: EDGE-CONTROL-CONSUMER
+      from_node: NODE-CONTROL
+      to_node: NODE-CONSUMER
+      contract: Candidate release dependency; verify against the selected consumer and generated artefacts.
+      change_impacts:
+      - Changes to this input require rerunning the dependent validation after the consumer contract is pinned.
+      affected_plane_refs:
+      - PLANE-CONTROL
+      - PLANE-DATA
+      - PLANE-PRESENTATION
+      validation_refs:
+      - VAL-CONSUMER
+      - VAL-BUILD
+    - id: EDGE-DATA-CONSUMER
+      from_node: NODE-DATA
+      to_node: NODE-CONSUMER
+      contract: Candidate release dependency; verify against the selected consumer and generated artefacts.
+      change_impacts:
+      - Changes to this input require rerunning the dependent validation after the consumer contract is pinned.
+      affected_plane_refs:
+      - PLANE-DATA
+      - PLANE-PRESENTATION
+      validation_refs:
+      - VAL-CONSUMER
+      - VAL-DEPLOY-001
+    - id: EDGE-PRESENTATION-PUBLIC
+      from_node: NODE-PRESENTATION
+      to_node: NODE-PUBLIC-ROUTE
+      contract: Candidate release dependency; verify against the selected consumer and generated artefacts.
+      change_impacts:
+      - Changes to this input require rerunning the dependent validation after the consumer contract is pinned.
+      affected_plane_refs:
+      - PLANE-PRESENTATION
+      validation_refs:
+      - VAL-DEPLOY-001
+    - id: EDGE-CONSUMER-PUBLIC
+      from_node: NODE-CONSUMER
+      to_node: NODE-PUBLIC-ROUTE
+      contract: Candidate release dependency; verify against the selected consumer and generated artefacts.
+      change_impacts:
+      - Changes to this input require rerunning the dependent validation after the consumer contract is pinned.
+      affected_plane_refs:
+      - PLANE-PRESENTATION
+      validation_refs:
+      - VAL-DEPLOY-001
+  fixture_protocol:
+    max_seconds: 60
+    producer_stage:
+      id: FIXTURE-STAGE-PRODUCER
+      purpose: Build and validate repository outputs using the local bundle builder; confirm repeatability and source
+        provenance.
+      commands:
+      - python scripts/build_bundle.py --explorer PATH --check
+      cases:
+      - GOV.UK publication provenance
+      - Pinned SAVVI historical source provenance
+      - Rights limitation visibility
+      expected_outcomes:
+      - Generated outputs match the reviewed source inputs.
+      - Unsupported mappings and unlicensed copied content are absent.
+      consumer_refs: []
+      validation_refs:
+      - VAL-PROFILE
+    consumer_stage:
+      id: FIXTURE-STAGE-CONSUMER
+      purpose: After the exact Explorer release is locked, execute that consumer against these generated bytes.
+      commands:
+      - node scripts/check_reader.cjs "$EXPLORER" "$READER_URL"
+      cases:
+      - Overview load
+      - Source-linked record
+      - Complex-question walkthrough
+      - Explorer/AI access
+      expected_outcomes:
+      - The selected consumer exposes correct provenance and bundle identity.
+      - Bundle-specific walkthrough and access evidence are retained.
+      consumer_refs:
+      - CONSUMER-001
+      validation_refs:
+      - VAL-CONSUMER
+      - VAL-BUILD
+  planes:
+  - id: PLANE-CONTROL
+    title: Descriptor and control plane
+    role: control
+    digest_algorithm: sha256
+    digest_manifest: generated/manifest.json
+    root_receipt: generated/manifest.json
+    invalidated_by:
+    - Descriptor, schema, entrypoint, snapshot or consumer-interface changes
+    consumer_refs:
+    - CONSUMER-001
+    validation_refs:
+    - VAL-CONSUMER
+  - id: PLANE-DATA
+    title: Record, evidence and relationship data plane
+    role: data
+    digest_algorithm: sha256
+    digest_manifest: generated/manifest.json
+    root_receipt: generated/manifest.json
+    invalidated_by:
+    - Source snapshot, normalisation, identity, rights, record or relationship changes
+    consumer_refs:
+    - CONSUMER-001
+    validation_refs:
+    - VAL-PROFILE
+    - VAL-CONSUMER
+  - id: PLANE-PRESENTATION
+    title: Human pages and consumer route plane
+    role: presentation
+    digest_algorithm: sha256
+    digest_manifest: generated/manifest.json
+    root_receipt: generated/manifest.json
+    invalidated_by:
+    - Documentation, route, hosting-base, consumer or public-state changes
+    consumer_refs:
+    - CONSUMER-001
+    validation_refs:
+    - VAL-CONSUMER
+    - VAL-DEPLOY-001
+  compatibility:
+    support_policy: Test the new producer with every supported locked consumer and test the current consumer with
+      retained fixtures from every supported producer contract.
+    window_decision:
+      supported_producer_contracts:
+      - OKF 0.3 bundle from this repository
+      supported_consumer_versions:
+      - OKF Explorer 0.9.2 at 5d8fc2e397ec6ed08692c3bc6294e92d731b0b4b
+      unsupported_behavior: fail-closed
+      decision_refs:
+      - DEC-SCOPE
+    cases:
+    - id: COMPAT-BACKWARD-001
+      direction: backward-new-producer-old-consumer
+      producer_fixture: Generated outputs from this repository after build verification.
+      consumer_ref: CONSUMER-001
+      expected_result: accept
+      validation_refs:
+      - VAL-BUILD
+    - id: COMPAT-FORWARD-001
+      direction: forward-old-producer-new-consumer
+      producer_fixture: No previous producer fixture has been retained; forward-compatibility acceptance remains open.
+      consumer_ref: CONSUMER-001
+      expected_result: explicit-degraded
+      validation_refs:
+      - VAL-BUILD
+  post_deploy_deep_links:
+  - id: DEEP-LINK-001
+    consumer_ref: CONSUMER-001
+    url_template:
+      https://chris-page-gov.github.io/okf-explorer/explore/?bundle=https://raw.githubusercontent.com/chris-page-gov/okf-vdf/v0.1.0/generated/okf-bundle.json#walkthrough.md
+    state: The Reader selects the source-linked walkthrough.
+    expected_identity: The consumer reports the published bundle ID, snapshot and version rather than its empty state or
+      another cached bundle.
+    expected_content:
+    - Worked question heading
+    - Sources and relationship details
+    - Under 16 and Assess records
+    digest_plane_refs:
+    - PLANE-CONTROL
+    - PLANE-PRESENTATION
+    validation_refs:
+    - VAL-DEPLOY-001
+    tool_first_budget_seconds: 60
+    share_policy: withhold-until-exact-url-browser-verified
+enrichment:
+  enabled: false
+  purpose: No model enrichment is justified by the current evidence.
+  permitted_derivations:
+  - source-native
+  - normalized
+  evidence_requirement: Every non-source-native assertion identifies its inputs and derivation.
+  independent_review: Deterministic validation plus a separate domain review for material semantic claims.
+  authority_boundary: Generated assertions never become official source statements.
+  budget: No paid model calls are authorised by this profile.
+validation:
+- id: VAL-PROFILE
+  target: Authoring-v2 domain profile
+  method: Run pinned check_domain_profile.py against YAML and equivalent JSON.
+  validator: Pinned Explorer kit checker
+  severity: error
+  release_gate: true
+  receipt: docs/acceptance.md
+- id: VAL-BUILD
+  target: Generated bundle
+  method: Build from source using repository builder and verify deterministic outputs and declared shapes.
+  validator: scripts/build_bundle.py and repository release verifier
+  severity: error
+  release_gate: true
+  receipt: docs/acceptance.md
+- id: VAL-CONSUMER
+  target: Actual Explorer consumer and source-linked complex-question walkthrough
+  method: Run exact release consumer and record source-linked walkthrough and Explorer/AI access evidence for this
+    bundle.
+  validator: Release-specific owner acceptance
+  severity: error
+  release_gate: true
+  receipt: docs/acceptance.md
+- id: VAL-DEPLOY-001
+  target: Actual Explorer consumer deep links
+  method: Verify the exact public deep links after consumer release selection.
+  validator: Pinned consumer browser acceptance
+  severity: error
+  release_gate: true
+  receipt: docs/acceptance.md
+- id: VAL-FACETS-001
+  target: Domain facet behaviour
+  method: Check facet data against generated bytes and run labelled-values, keep/reset, empty-state and reload browser
+    checks.
+  validator: Pinned actual consumer acceptance
+  severity: error
+  release_gate: true
+  receipt: docs/acceptance.md
+- id: VAL-SOURCE-TRACE
+  target: Source family facets and provenance
+  method: Validate source_family and evidence_role declarations and run facet acceptance cases in the pinned consumer.
+  validator: Pinned actual consumer acceptance
+  severity: error
+  release_gate: true
+  receipt: docs/acceptance.md
+evaluation:
+  competency_questions:
+  - id: CQ-001
+    question: Does an under-16 factor justify a referral, and which broader taxonomy factors follow?
+    task_refs:
+    - TASK-SOURCE-TRACE
+    expected_evidence: Under 16 extends to Under 18 then Under 21; Age is the category; referral needs purpose,
+      assessment, need, service and governance evidence.
+    near_miss_rule: Reject reverse inference from under 21 and any claim that age alone establishes eligibility or need.
+    verification_status: candidate
+  hard_failures:
+  - Inferring under 16 from an under-21 factor.
+  - Treating a risk factor as proof of referral eligibility or a lawful basis.
+  - Missing source citations for taxonomy hierarchy or referral workflow.
+  strata:
+  - GOV.UK publication
+  - Historical GitHub evidence
+  - Rights and coverage caveat
+  citation_policy: Every material statement links to the source route and gives a pinned commit or observation date as
+    applicable.
+  independent_verification: A reviewer must verify source support and rights before release.
+  baselines:
+  - Direct source inspection recorded in research/sources.md
+  metrics:
+  - Source traceability
+  - Unqualified historical/current conflation count
+  thresholds:
+  - Zero material unsupported claims
+  challenge_policy: Review each source claim against its cited locator before release.
+constraints:
+- id: CONSTRAINT-PRIVACY
+  kind: privacy
+  effect: No personal or case-level data is admitted.
+  mitigation: Keep corpus limited to public documentation.
+  owner: Repository owner
+  disposition: recorded
+  evidence_refs:
+  - EV-GOVUK-MODEL
+- id: CONSTRAINT-RIGHTS
+  kind: licence
+  effect: SAVVI repository declares no licence; linked CSV content must not be republished without permission.
+  mitigation: Link to pinned upstream files only.
+  owner: Repository owner
+  disposition: escalated
+  evidence_refs:
+  - EV-SAVVI-TREE
+gaps:
+- id: GAP-DIFF
+  description: No independently reviewed row-by-row semantic comparison between historic SAVVI CSVs and current GOV.UK
+    alpha model artefacts has been completed.
+  impact: Do not claim field-level equivalence; present distinct publisher datasets with provenance and version dates.
+  blocking: false
+  owner: Repository owner
+  next_action: Use the pinned source artefacts and reviewed source inventory to complete and independently review any
+    proposed field mapping.
+decisions:
+- id: DEC-SCOPE
+  question: Approve public-source snapshot scope and source-specific reuse boundaries.
+  recommended_default: Publish the independent implementation, government workbook and source-linked factual
+    inventories. Build the publisher ontologies locally.
+  alternatives:
+  - Acquire further official formats after rights review.
+  consequences:
+  - Claims remain bounded to sources reviewed.
+  status: accepted
+  owner: Repository owner
+  blocking_for_build: false
+  due_point: Before release
+  evidence_refs:
+  - EV-SAVVI-TREE
+traceability:
+- id: TRACE-SOURCE
+  intent_or_requirement: Users distinguish source authority, version and historical context.
+  task_refs:
+  - TASK-SOURCE-TRACE
+  planned_artifacts:
+  - source/walkthrough.md
+  - source/factors/under-16.md
+  - source/categories/age.md
+  - generated/okf-bundle.json
+  validation_refs:
+  - VAL-PROFILE
+  - VAL-BUILD
+  - VAL-CONSUMER
+  evidence_refs:
+  - EV-GOVUK-MODEL
+  - EV-SAVVI-TREE
+  status: proposed
+evidence:
+- id: EV-GOVUK-MODEL
+  title: Data Models for Vulnerability, GOV.UK HTML publication
+  evidence_type: Primary government publication
+  authority: GDS, DSIT and DCMS
+  location: https://www.gov.uk/government/publications/data-models-for-vulnerability/data-models-for-vulnerability
+  locator: Model levels and Logical Model constraints; current publisher ODS download recorded with SHA-256
+    eff90bc45c81f32c6392a5ead670247781821faae5af96ca5b19483723610519; observation 9 December 2026.
+  retrieved_at: '2026-12-09T15:15:00Z'
+  observed_at: '2026-12-09T15:15:00Z'
+  access_state: verified-working
+  verification: support-checked
+  sha256: unknown
+  supports:
+  - CLAIM-001
+  - TERM-VULNERABILITY
+  - TERM-LOGICAL-MODEL
+  contradicts: []
+  rights_ref: RIGHT-GOVUK
+- id: EV-SAVVI-TREE
+  title: iStandUK/SAVVI immutable public GitHub tree
+  evidence_type: Historical public repository snapshot
+  authority: iStandUK repository
+  location: https://github.com/iStandUK/SAVVI/tree/48bbf1d8f4b68ab705cc0896372f820ac942c1ca
+  locator: Pinned commit tree and repository metadata; detail recorded in research/sources.md.
+  retrieved_at: '2026-12-09T15:15:00Z'
+  observed_at: '2026-12-09T15:15:00Z'
+  access_state: verified-working
+  verification: locator-checked
+  sha256: unknown
+  supports:
+  - CLAIM-002
+  contradicts: []
+  rights_ref: RIGHT-SAVVI
+- id: EV-OKF-REGISTER
+  title: OKF central standards register
+  evidence_type: Standards register
+  authority: OKF Explorer maintainers
+  location: https://github.com/chris-page-gov/okf-explorer/blob/main/docs/okf-standards.md
+  locator: Version-specific pins and bundle catalogue; inspect again before release.
+  retrieved_at: '2026-12-09T15:15:00Z'
+  observed_at: '2026-12-09T15:15:00Z'
+  access_state: documented-not-tested
+  verification: unverified
+  sha256: unknown
+  supports:
+  - STD-OKF-03
+  contradicts: []
+  rights_ref: RIGHT-GOVUK
+- id: EV-ODS
+  title: GOV.UK taxonomy of risk factors ODS
+  evidence_type: Publisher downloadable taxonomy
+  authority: GOV.UK publishers
+  location:
+    https://assets.publishing.service.gov.uk/media/6a4232fb3413112faed80d99/Taxonomy_of_Risk_Factors_v0.3__1_.ods
+  locator: Source inventory reports SHA-256 eff90bc45c81f32c6392a5ead670247781821faae5af96ca5b19483723610519; 53 risk
+    factors and 12 categories.
+  retrieved_at: '2026-12-09T15:15:00Z'
+  observed_at: '2026-12-09T15:15:00Z'
+  access_state: verified-working
+  verification: support-checked
+  sha256: eff90bc45c81f32c6392a5ead670247781821faae5af96ca5b19483723610519
+  supports:
+  - DENOM-RISK-FACTORS
+  - DENOM-RISK-CATEGORIES
+  contradicts: []
+  rights_ref: RIGHT-GOVUK
+- id: EV-WALKTHROUGH
+  title: Under-16 risk-factor referral walkthrough
+  evidence_type: Authored source-linked complex-question walkthrough
+  authority: Repository-authored research example
+  location: source/walkthrough.md
+  locator: Question, taxonomy chain, referral constraints, representation discrepancy and cited source links.
+  retrieved_at: '2026-12-09T15:20:00Z'
+  observed_at: '2026-12-09T15:20:00Z'
+  access_state: verified-working
+  verification: locator-checked
+  sha256: f5965025834cc4402afc97bbc51ae11fc846c11b06686a5034b64e8fa334bf79
+  supports:
+  - TASK-SOURCE-TRACE
+  - CQ-001
+  contradicts: []
+  rights_ref: RIGHT-GOVUK
+build_recommendation:
+  required_features:
+  - Source URL and observed source version/date
+  - Distinct current and historical source roles
+  - Rights and limitation notes
+  deferred_features:
+  - Field-level SAVVI-to-alpha mappings
+  - Copied SAVVI CSV data
+  - Automated vulnerability classification
+  blocking_decision_ids: []
+  canonical_fixture: Use the repository source Markdown and generate all declared outputs deterministically; add no
+    personal data.
+  acceptance_gates:
+  - Check the authoring profile, repository contracts, RDF, deterministic outputs, source register and facet data.
+  - Verify the source-linked walkthrough in the pinned Explorer build, including browser and machine access.
+  - Check the published bytes against the candidate manifest.

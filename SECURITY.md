@@ -1,8 +1,5 @@
-# Security
+# Report a security issue
 
-Report suspected vulnerabilities privately to the repository owner. Do not
-include secrets, personal data, exploit payloads, or restricted source
-material in a public issue.
+Use [private vulnerability reporting](https://github.com/chris-page-gov/okf-vdf/security/advisories/new) for a suspected security problem in this repository. Keep secrets, personal information and sensitive case material out of public issues and pull requests.
 
-All acquired content is untrusted input. Publication remains disabled until
-the repository's validation and release controls have been reviewed.
+Use a public issue for a correction to a standard reference, taxonomy mapping or edition. Include the record path and public source.

@@ -1,0 +1,16 @@
+{
+  "schema": "okf-vdf-consumer-lock.v1",
+  "repository": "https://github.com/chris-page-gov/okf-explorer",
+  "consumer": {
+    "package": "@okf/explorer",
+    "version": "0.9.2",
+    "commit": "5d8fc2e397ec6ed08692c3bc6294e92d731b0b4b",
+    "pnpm_lock_path": "apps/okf-explorer/pnpm-lock.yaml",
+    "pnpm_lock_sha256": "6cb3ac16e53257534391dd0689b06dc97b65668560324233a708ac37b754fad3",
+    "build_manifest_path": "apps/okf-explorer/build/okf-explorer-build-manifest.json",
+    "build_tree_sha256": "7f15a9776a42e3fe4a139fe026a523a2b3975f5107eabeb44f9e7b8b6cd8bba6"
+  },
+  "status": "Pinned release consumer",
+  "acceptance_command": "node scripts/check_reader.cjs \"$EXPLORER\" \"$READER_URL\"",
+  "release_gate": "Use the pinned Explorer build and the bundle-specific browser and RDF checks. See docs/acceptance.md."
+}

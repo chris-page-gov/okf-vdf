@@ -1,0 +1,290 @@
+[
+  {
+    "id": "govuk-alpha",
+    "title": "Vulnerabilities Data Standards: overview and guidance",
+    "url": "https://www.gov.uk/government/publications/vulnerabilities-data-standards-overview-and-guidance",
+    "summary": "Explains how to review and use the alpha publications.",
+    "role": "Government alpha guidance",
+    "publisher": "Government Digital Service, DSIT and DCMS",
+    "rights": "Open Government Licence v3.0, subject to exceptions"
+  },
+  {
+    "id": "govuk-model",
+    "title": "Data Models for Vulnerability",
+    "url": "https://www.gov.uk/government/publications/data-models-for-vulnerability",
+    "summary": "Publication page for HTML and PDF models; HTML added 8 July 2026.",
+    "role": "Primary government model publication",
+    "publisher": "Government Digital Service, DSIT and DCMS",
+    "rights": "Open Government Licence v3.0, subject to exceptions"
+  },
+  {
+    "id": "govuk-model-html",
+    "title": "Data Models for Vulnerability (HTML)",
+    "url": "https://www.gov.uk/government/publications/data-models-for-vulnerability/data-models-for-vulnerability",
+    "summary": "Model levels, revision history, use cases and listed machine-readable formats.",
+    "role": "Accessible model guidance",
+    "publisher": "Government Digital Service, DSIT and DCMS",
+    "rights": "Open Government Licence v3.0, subject to exceptions"
+  },
+  {
+    "id": "govuk-model-pdf",
+    "title": "Data Models for Vulnerability (PDF)",
+    "url": "https://assets.publishing.service.gov.uk/media/6a4ba59e1c8bd7ce25a5ec11/Conceptual_and_Logical_Data_Models_for_Vulnerability__1_.pdf",
+    "summary": "38-page edition recording 2026 Concept and Logical Model revisions.",
+    "role": "Fixed document edition",
+    "publisher": "Government Digital Service, DSIT and DCMS",
+    "rights": "Open Government Licence v3.0, subject to exceptions"
+  },
+  {
+    "id": "savvi-playbook",
+    "title": "SAVVI playbook",
+    "url": "https://docs.superhuman.com/@savvi/welcome",
+    "summary": "Public navigable SAVVI implementation playbook.",
+    "role": "Implementation playbook",
+    "publisher": "iStandUK / SAVVI",
+    "rights": "No explicit licence verified. confirm before reuse"
+  },
+  {
+    "id": "istanduk-overview",
+    "title": "iStandUK and SAVVI",
+    "url": "https://istanduk.org/istanduk-and-savvi-2/",
+    "summary": "Programme components, principles, governance and adoption context.",
+    "role": "Programme account",
+    "publisher": "iStandUK",
+    "rights": "No explicit reuse licence verified"
+  },
+  {
+    "id": "savvi-tree",
+    "title": "iStandUK/SAVVI immutable tree",
+    "url": "https://github.com/iStandUK/SAVVI/tree/48bbf1d8f4b68ab705cc0896372f820ac942c1ca",
+    "summary": "Tree contains README and six CSV artefacts; repository last pushed 11 February 2021, no licence declared.",
+    "role": "Immutable upstream inventory",
+    "publisher": "iStandUK",
+    "rights": "No licence declared in repository metadata"
+  },
+  {
+    "id": "savvi-concept-csv",
+    "title": "SAVVI Concept Model.csv",
+    "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Concept%20Model.csv",
+    "summary": "Historical machine-readable concept model CSV.",
+    "role": "Machine-readable concept artefact",
+    "publisher": "iStandUK",
+    "rights": "No licence declared in repository metadata"
+  },
+  {
+    "id": "savvi-logical-csv",
+    "title": "SAVVI Logical Model.csv",
+    "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Logical%20Model.csv",
+    "summary": "Historical logical model CSV, not a pinned 2026 Alpha release.",
+    "role": "Machine-readable logical artefact",
+    "publisher": "iStandUK",
+    "rights": "No licence declared in repository metadata"
+  },
+  {
+    "id": "savvi-usecases-csv",
+    "title": "SAVVI Use Cases.csv",
+    "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Use%20Cases.csv",
+    "summary": "Historical use-case CSV for provenance and comparison.",
+    "role": "Machine-readable use cases",
+    "publisher": "iStandUK",
+    "rights": "No licence declared in repository metadata"
+  },
+  {
+    "id": "local-digital",
+    "title": "SAVVI Local Digital funded project",
+    "url": "https://www.localdigital.gov.uk/funded-project/savvi/",
+    "summary": "Project record covering funding, deep dives and early test subjects.",
+    "role": "Implementation evidence",
+    "publisher": "MHCLG Local Digital",
+    "rights": "Open Government Licence v3.0, subject to exceptions"
+  },
+  {
+    "id": "mhclg-pilot",
+    "title": "New pilot to help councils identify and support residents at risk earlier",
+    "url": "https://mhclgdigital.blog.gov.uk/2026/03/11/new-pilot-to-help-councils-identify-and-support-residents-at-risk-to-vulnerability-earlier/",
+    "summary": "Announces SAVVI and Open Referral UK Greater Manchester pilot focused on economic inactivity.",
+    "role": "Recent adoption evidence",
+    "publisher": "MHCLG Digital",
+    "rights": "Open Government Licence v3.0, subject to exceptions"
+  },
+  {
+    "id": "improvement-service",
+    "title": "SAVVI at Improvement Service",
+    "url": "https://www.improvementservice.org.uk/products-and-services/inequality-economy-and-climate-change/savvi-scalable-approach-to-vulnerability-via-interoperability",
+    "summary": "Scottish implementation pathway and linked rural child poverty case study.",
+    "role": "Adjacent implementation evidence",
+    "publisher": "Improvement Service",
+    "rights": "No explicit licence verified"
+  },
+  {
+    "id": "collection",
+    "title": "Vulnerabilities Data Standard Alpha Release",
+    "url": "https://www.gov.uk/government/collections/vulnerabilities-data-standard-alpha-release",
+    "summary": "The collection lists four components. The alpha feedback period closed on 4 September 2026.",
+    "publisher": "UK government",
+    "rights": "Open Government Licence v3.0 where indicated, subject to exceptions.",
+    "role": "Alpha publication"
+  },
+  {
+    "id": "taxonomy",
+    "title": "Taxonomy of Risk Factors",
+    "url": "https://www.gov.uk/government/publications/taxonomy-of-vulnerability-risk-factors/taxonomy-of-risk-factors",
+    "summary": "Hierarchy and classification rules for risk factors.",
+    "publisher": "UK government",
+    "rights": "Open Government Licence v3.0 where indicated, subject to exceptions.",
+    "role": "Alpha publication"
+  },
+  {
+    "id": "taxonomy-ods",
+    "title": "Taxonomy of Risk Factors (ODS)",
+    "url": "https://assets.publishing.service.gov.uk/media/6a4232fb3413112faed80d99/Taxonomy_of_Risk_Factors_v0.3__1_.ods",
+    "summary": "Version 0.3. The workbook contains 53 risk factors and 12 classification entries.",
+    "publisher": "UK government",
+    "rights": "Open Government Licence v3.0 where indicated, subject to exceptions.",
+    "role": "Alpha publication"
+  },
+  {
+    "id": "taxonomy-governance",
+    "title": "Governance of taxonomies (relating to vulnerabilities)",
+    "url": "https://www.gov.uk/government/publications/governance-of-vulnerability-related-taxonomies/governance-of-taxonomies-relating-to-vulnerabilities",
+    "summary": "Records the Working Group review process and ownership arrangements.",
+    "publisher": "UK government",
+    "rights": "Open Government Licence v3.0 where indicated, subject to exceptions.",
+    "role": "Alpha publication"
+  },
+  {
+    "id": "working-group",
+    "title": "Vulnerabilities Working Group",
+    "url": "https://www.gov.uk/government/publications/vulnerabilities-working-group",
+    "summary": "Meeting records on standards, terminology and trust.",
+    "publisher": "UK government",
+    "rights": "Open Government Licence v3.0 where indicated, subject to exceptions.",
+    "role": "Working group evidence"
+  },
+  {
+    "id": "standards",
+    "title": "SAVVI data standards",
+    "url": "https://docs.superhuman.com/@savvi/welcome/data-standards-269",
+    "summary": "Index to the four standards and submissions to the working group.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Programme documentation"
+  },
+  {
+    "id": "playbook",
+    "title": "SAVVI Playbook",
+    "url": "https://docs.superhuman.com/@savvi/welcome/savvi-playbook-191",
+    "summary": "Programme guidance for local implementations.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Programme documentation"
+  },
+  {
+    "id": "dictionary",
+    "title": "The Data Dictionary",
+    "url": "https://docs.superhuman.com/@savvi/welcome/the-data-dictionary-283",
+    "summary": "Reusable field structures and code lists.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Programme documentation"
+  },
+  {
+    "id": "physical",
+    "title": "The Physical Model",
+    "url": "https://docs.superhuman.com/@savvi/welcome/the-physical-model-295",
+    "summary": "Guide to message formats for specific exchanges.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Programme documentation"
+  },
+  {
+    "id": "cases",
+    "title": "SAVVI case studies",
+    "url": "https://docs.superhuman.com/@savvi/welcome/case-studies-109",
+    "summary": "Implementation examples provided by the programme.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Programme documentation"
+  },
+  {
+    "id": "concept-baseline",
+    "title": "SAVVI concept model baseline",
+    "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-concept-model/1.0.2-baseline/",
+    "summary": "Publisher model and machine-readable exports linked from GOV.UK.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Publisher baseline"
+  },
+  {
+    "id": "concept-ttl",
+    "title": "SAVVI concept model ontology",
+    "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-concept-model/1.0.2-baseline/conceptmodel.ttl",
+    "summary": "Turtle graph declares an OWL ontology with versionInfo 1.0.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Publisher ontology"
+  },
+  {
+    "id": "logical-baseline",
+    "title": "SAVVI logical model baseline",
+    "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/",
+    "summary": "Publisher model and machine-readable exports linked from GOV.UK.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Publisher baseline"
+  },
+  {
+    "id": "logical-ttl",
+    "title": "SAVVI logical model ontology",
+    "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/logicalmodel.ttl",
+    "summary": "Turtle graph declares an OWL ontology with versionInfo 1.0.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Publisher ontology"
+  },
+  {
+    "id": "logical-xsd",
+    "title": "SAVVI logical XML Schema",
+    "url": "https://www.digitalservicedesigner.com/dsdpublish/savvi-logical-model/1.0.2-baseline/SAVVI_Logical_Model.xsd",
+    "summary": "Defines XML complex types and imports a separate data dictionary.",
+    "publisher": "SAVVI",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Publisher schema"
+  },
+  {
+    "id": "modelvisual",
+    "title": "Model Visual",
+    "url": "https://github.com/iStandUK/ModelVisual/blob/2255048c25d750871c6a32ad665cae3d6b3b54a7/README.md",
+    "summary": "Historical model visualiser, inputs, dependencies and diagram formats.",
+    "publisher": "iStandUK",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Historical repository"
+  },
+  {
+    "id": "modelvisual-runner",
+    "title": "Model Visual generator entry point",
+    "url": "https://github.com/iStandUK/ModelVisual/blob/2255048c25d750871c6a32ad665cae3d6b3b54a7/runAll.py",
+    "summary": "Names the five model inputs and generation stages.",
+    "publisher": "iStandUK",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Historical source code"
+  },
+  {
+    "id": "istand",
+    "title": "Scalable Approach to Vulnerability via Interoperability",
+    "url": "https://istanduk.org/savvi/",
+    "summary": "Origins in the Covid-19 challenge and council project work.",
+    "publisher": "iStandUK",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Programme account"
+  },
+  {
+    "id": "interview",
+    "title": "Setting sights on a wider impact for SAVVI",
+    "url": "https://www.ukauthority.com/articles/setting-sights-on-a-wider-impact-for-savvi/",
+    "summary": "October 2024 interview on the playbook, governance and wider use.",
+    "publisher": "UKAuthority",
+    "rights": "Linked and described. No redistribution permission assumed.",
+    "role": "Independent reporting"
+  }
+]
