@@ -1,0 +1,48 @@
+{
+  "schema": "okf-release-evidence-compatibility-profile.v1",
+  "title": "VDF evidence manifest compatibility",
+  "purpose": "Check the producer identity and all artefacts consumed from the published Git tree.",
+  "producer": {
+    "name": "okf-vdf",
+    "version": "0.1.0"
+  },
+  "schemas": [
+    {
+      "filename": "manifest.schema.json",
+      "sha256": "f1d00c0e14ee4b23bcabfb7b85aeda2e1c91d31a60700dd29c1145b699565db1",
+      "required_schema_values": [
+        {
+          "pointer": "/required",
+          "contains": [
+            "producer",
+            "snapshot",
+            "artifacts",
+            "rdf_sha256"
+          ]
+        }
+      ]
+    }
+  ],
+  "manifest_expectations": {
+    "producer_pointer": "/producer",
+    "artifacts_pointer": "/artifacts",
+    "equals": {
+      "/okf_version": "0.3",
+      "/schema": "vdf-evidence-manifest.v1",
+      "/profile": "urn:okf:vdf:profile:v1"
+    },
+    "required_non_empty": [
+      "/snapshot",
+      "/explorer_revision",
+      "/rdf_sha256"
+    ],
+    "required_artifact_paths": [
+      "core-source-check.json",
+      "okf-bundle.json",
+      "okf-bundle.jsonld",
+      "okf-bundle.nq",
+      "okf-bundle.yamlld",
+      "okf-relationships.json"
+    ]
+  }
+}

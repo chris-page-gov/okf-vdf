@@ -1,0 +1,88 @@
+{
+  "id": "urn:okf:vdf:profile:v1",
+  "title": "Vulnerabilities Data Standard evidence profile",
+  "version": "0.1.0",
+  "observed_at": "2026-12-09T15:10:00Z",
+  "core": "0.3",
+  "authority": "Independent evidence and navigation profile for the UK government alpha and SAVVI publications.",
+  "record_types": {
+    "Evidence guide": "EvidenceGuide",
+    "Publication": "Publication",
+    "Practice example": "PracticeExample",
+    "Model class": "ModelClass",
+    "Risk factor": "RiskFactor",
+    "Risk category": "RiskCategory",
+    "Process phase": "ProcessPhase",
+    "Historical repository": "HistoricalRepository"
+  },
+  "relationships": {
+    "includes": [
+      "includes",
+      "is included in"
+    ],
+    "describes": [
+      "describes",
+      "is described by"
+    ],
+    "documentedIn": [
+      "is documented in",
+      "documents"
+    ],
+    "extendsFactor": [
+      "is a more specific factor than",
+      "has more specific factor"
+    ],
+    "inCategory": [
+      "is classified under",
+      "classifies"
+    ],
+    "subCategoryOf": [
+      "is a subcategory of",
+      "has subcategory"
+    ],
+    "illustrates": [
+      "illustrates",
+      "is illustrated by"
+    ],
+    "setsRulesFor": [
+      "sets rules for",
+      "is governed by"
+    ]
+  },
+  "required_record_fields": [
+    "title",
+    "type",
+    "description",
+    "sources"
+  ],
+  "evidence_policy": "Each authored relationship cites an HTTPS source on the originating record. A local record describes a vocabulary item. The optional x-vdf-publisher-iri identifies the upstream term.",
+  "taxonomy_policy": "Keep classifications, narrower factors and local publication evidence distinct. Preserve the workbook row, native label and declared parents.",
+  "data_boundary": "Public standards, metadata and research only. Individual case records and operational decisions are outside this profile.",
+  "primary_source_families": {
+    "Government alpha": [
+      "collection",
+      "govuk-model-html",
+      "taxonomy",
+      "taxonomy-governance",
+      "taxonomy-ods"
+    ],
+    "SAVVI model baseline": [
+      "concept-baseline",
+      "concept-ttl",
+      "logical-baseline",
+      "logical-ttl",
+      "logical-xsd"
+    ],
+    "Historical GitHub": [
+      "modelvisual",
+      "savvi-tree"
+    ],
+    "Programme account": [
+      "istand"
+    ],
+    "Council implementation": [
+      "mhclg-pilot"
+    ]
+  },
+  "facet_policy": "Source family uses the first source cited on each record. Evidence role uses its authored record type."
+}

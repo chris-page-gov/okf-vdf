@@ -1,0 +1,18 @@
+# Logical model classes
+
+- [Action](action.md)
+- [Assessment](assessment.md)
+- [Attribute](attribute.md)
+- [Case](case.md)
+- [Contact Event](contact-event.md)
+- [Household](household.md)
+- [Need](need.md)
+- [Organisation](organisation.md)
+- [Outcome](outcome.md)
+- [Person](person.md)
+- [Place](place.md)
+- [Plan](plan.md)
+- [Referral](referral.md)
+- [Residence](residence.md)
+- [Service](service.md)
+- [Vulnerability](vulnerability.md)

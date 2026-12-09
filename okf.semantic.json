@@ -3,30 +3,61 @@
   "repository": {
     "name": "okf-vdf",
     "role": "governed-producer",
-    "root_index": "README.md"
+    "root_index": "source/index.md"
   },
   "okf_core": {
     "version": "0.3",
     "specification": "https://github.com/open-knowledge-format/open-knowledge-format/blob/527e81aff55992be21507e97004286789126f88c/SPEC.md",
-    "status": "migration"
+    "status": "conformant"
   },
   "semantic_layer": {
     "profile": "https://chris-page-gov.github.io/okf-explorer/profile/bundle-wiki/v2/",
-    "state": "migration",
+    "state": "generated-yaml-ld-assertion-graph",
     "authoritative_inputs": [
       "source/"
     ],
-    "outputs": [],
+    "outputs": [
+      {
+        "path": "generated/okf-bundle.yamlld",
+        "role": "semantic-yaml-ld",
+        "required": true,
+        "generated": true
+      },
+      {
+        "path": "generated/okf-bundle.jsonld",
+        "role": "semantic-json-ld",
+        "required": true,
+        "generated": true
+      },
+      {
+        "path": "generated/okf-relationships.json",
+        "role": "relationship-runtime",
+        "required": true,
+        "generated": true
+      },
+      {
+        "path": "generated/okf-bundle.json",
+        "role": "explorer-runtime",
+        "required": true,
+        "generated": true
+      },
+      {
+        "path": "profiles/bundle-wiki/v1/semantic-assertion.schema.json",
+        "role": "relationship-schema",
+        "generated": false,
+        "required": true
+      }
+    ],
     "context_policy": "pinned-local-contexts-no-browser-remote-expansion",
     "identity_policy": "absolute-semantic-iri-plus-validated-local-route",
     "limitations": [
-      "The bootstrap declares a migration boundary only; no semantic corpus or assertion has been reviewed."
+      "The public projection describes publisher classes and the alpha workbook. Raw publisher ontologies can be materialised locally using the pinned files."
     ]
   },
   "relationship_contract": {
     "schema": "https://chris-page-gov.github.io/okf-explorer/profile/bundle-wiki/v1/semantic-assertion.schema.json",
-    "authoring": "runtime-assertion-migration",
-    "direct_triple_policy": "migration-pending",
+    "authoring": "authored-markdown-reference-graph-with-rich-generated-assertions",
+    "direct_triple_policy": "required-with-reification",
     "predicate_policy": "absolute-iri",
     "required_fields": [
       "id",
@@ -49,12 +80,16 @@
   },
   "tooling": {
     "setup": [],
-    "build": [],
-    "check": []
+    "build": [
+      "python scripts/build_bundle.py --explorer \"$EXPLORER\""
+    ],
+    "check": [
+      "python scripts/verify.py --explorer \"$EXPLORER\""
+    ]
   },
   "reader": {
     "consumer": "https://chris-page-gov.github.io/okf-explorer/",
-    "delivery": "yaml-ld-small-graph",
+    "delivery": "json-small-bundle-projection",
     "preserves": [
       "direction",
       "semantic-identities",

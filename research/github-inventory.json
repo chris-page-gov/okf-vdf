@@ -1,0 +1,208 @@
+[
+  {
+    "repository": "iStandUK/SAVVI",
+    "revision": "48bbf1d8f4b68ab705cc0896372f820ac942c1ca",
+    "tree": "cf0cd2b913a68e0c66b9235dc69b8615bf45cd38",
+    "tracked_files": 7,
+    "files_by_top_level": {
+      "(root)": 7
+    },
+    "licence": "No repository licence identified",
+    "model_inputs": [
+      {
+        "path": "SAVVI Concept Model.csv",
+        "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Concept%20Model.csv",
+        "sha256": "4b46509552f2bae2e37a22d54fca004d30e2fc9fd574d918cdd6f5a3ce110cc6",
+        "nonempty_rows": 35,
+        "columns": [
+          "Concept",
+          "Label",
+          "Sub Class of",
+          "Definition",
+          "Note - how is this used in SAVVI?",
+          "Sources",
+          "Relationship",
+          "Object",
+          "Open Referral UK",
+          "Actions"
+        ]
+      },
+      {
+        "path": "SAVVI Configuration.csv",
+        "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Configuration.csv",
+        "sha256": "a5b145ac7ece9e6a9e349f0cb89b5b7c1e12be321452f8e4450287b2ad101081",
+        "nonempty_rows": 8,
+        "columns": [
+          "Field Type",
+          "Definition",
+          "Attribute Occurs",
+          "Required"
+        ]
+      },
+      {
+        "path": "SAVVI Data Structures.csv",
+        "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Data%20Structures.csv",
+        "sha256": "09d58b68cd5773888975726dac52dbe1d5fb17072c82819f0164907edbcb4fa5",
+        "nonempty_rows": 18,
+        "columns": [
+          "Structure",
+          "Structure Description",
+          "Attributes",
+          "Description",
+          "Field Type",
+          "Occurs",
+          "Required",
+          "Source",
+          "Permitted Values",
+          "Issues"
+        ]
+      },
+      {
+        "path": "SAVVI Logical Model.csv",
+        "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Logical%20Model.csv",
+        "sha256": "0d39c062c9bcb289893a85984ebcadcd60f930288632ac4686d2e3175ecc9abc",
+        "nonempty_rows": 62,
+        "columns": [
+          "Entity",
+          "Concept",
+          "Concept Description",
+          "Entity Description",
+          "Attributes",
+          "Description",
+          "Field Type",
+          "Data Structure",
+          "Occurs",
+          "Required",
+          "Source",
+          "Permitted Values",
+          "Issues"
+        ]
+      },
+      {
+        "path": "SAVVI Terminology.csv",
+        "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Terminology.csv",
+        "sha256": "170cf6a8702933deeff2e4da5838900e73ca1ea573149fbd9ee0595981313ca9",
+        "nonempty_rows": 7,
+        "columns": [
+          "savvi:AttributeTypes",
+          "savvi:OrganisationTypes",
+          "hl7:contact-point-system",
+          "savvi:ContactMethods",
+          "savvi:ContactDirections",
+          "savvi:PlanStatuses",
+          "http://hl7.org/fhir/ValueSet/administrative-gender"
+        ]
+      },
+      {
+        "path": "SAVVI Use Cases.csv",
+        "url": "https://github.com/iStandUK/SAVVI/blob/48bbf1d8f4b68ab705cc0896372f820ac942c1ca/SAVVI%20Use%20Cases.csv",
+        "sha256": "024664886f2bf45a7e44cc9e45ef80f2e815a8f199171afa58c13a610b5dd95f",
+        "nonempty_rows": 22,
+        "columns": [
+          "Use Case",
+          "Concepts",
+          "Entities"
+        ]
+      }
+    ]
+  },
+  {
+    "repository": "iStandUK/ModelVisual",
+    "revision": "2255048c25d750871c6a32ad665cae3d6b3b54a7",
+    "tree": "ffcccb304a24ea5b7083ebabc1ae08f1ec151a55",
+    "tracked_files": 110,
+    "files_by_top_level": {
+      "(root)": 8,
+      ".idea": 12,
+      "csv": 15,
+      "csv_output": 21,
+      "graph_output": 54
+    },
+    "licence": "No repository licence identified",
+    "model_inputs": [
+      {
+        "path": "csv/SAVVI Concept and Logical Model - Concept Model.csv",
+        "url": "https://github.com/iStandUK/ModelVisual/blob/2255048c25d750871c6a32ad665cae3d6b3b54a7/csv/SAVVI%20Concept%20and%20Logical%20Model%20-%20Concept%20Model.csv",
+        "sha256": "143e409a2464390522c1150fb045569ca74662f8e1e063929aa785956004a946",
+        "nonempty_rows": 35,
+        "columns": [
+          "Concept",
+          "Label",
+          "Sub Class of",
+          "Definition",
+          "Note - how is this used in SAVVI?",
+          "Sources",
+          "Relationship",
+          "Object",
+          "Open Referral UK",
+          "Actions"
+        ]
+      },
+      {
+        "path": "csv/SAVVI Concept and Logical Model - Data Structures.csv",
+        "url": "https://github.com/iStandUK/ModelVisual/blob/2255048c25d750871c6a32ad665cae3d6b3b54a7/csv/SAVVI%20Concept%20and%20Logical%20Model%20-%20Data%20Structures.csv",
+        "sha256": "b4fb35775c6a16219392e903b3740e47c44802c2f3a558166ab6caf2eec840a2",
+        "nonempty_rows": 18,
+        "columns": [
+          "Structure",
+          "Structure Description",
+          "Attributes",
+          "Description",
+          "Field Type",
+          "Occurs",
+          "Required",
+          "Source",
+          "Permitted Values",
+          "Issues"
+        ]
+      },
+      {
+        "path": "csv/SAVVI Concept and Logical Model - Logical Model.csv",
+        "url": "https://github.com/iStandUK/ModelVisual/blob/2255048c25d750871c6a32ad665cae3d6b3b54a7/csv/SAVVI%20Concept%20and%20Logical%20Model%20-%20Logical%20Model.csv",
+        "sha256": "3fe26a7da0054137c0767fe1bbbf93dc73066732639f2c6cb9e35c03e826f79d",
+        "nonempty_rows": 62,
+        "columns": [
+          "Entity",
+          "Concept",
+          "Concept Description",
+          "Entity Description",
+          "Attributes",
+          "Description",
+          "Field Type",
+          "Data Structure",
+          "Occurs",
+          "Required",
+          "Source",
+          "Permitted Values",
+          "Issues"
+        ]
+      },
+      {
+        "path": "csv/SAVVI Concept and Logical Model - Terminology.csv",
+        "url": "https://github.com/iStandUK/ModelVisual/blob/2255048c25d750871c6a32ad665cae3d6b3b54a7/csv/SAVVI%20Concept%20and%20Logical%20Model%20-%20Terminology.csv",
+        "sha256": "46144e058db3ad816b44c06c420721652d879cdc4ab0d3dbead8d9da3d630a2b",
+        "nonempty_rows": 7,
+        "columns": [
+          "savvi:AttributeTypes",
+          "savvi:OrganisationTypes",
+          "hl7:contact-point-system",
+          "savvi:ContactMethods",
+          "savvi:ContactDirections",
+          "savvi:PlanStatuses",
+          "http://hl7.org/fhir/ValueSet/administrative-gender"
+        ]
+      },
+      {
+        "path": "csv/SAVVI Concept and Logical Model - Use Cases.csv",
+        "url": "https://github.com/iStandUK/ModelVisual/blob/2255048c25d750871c6a32ad665cae3d6b3b54a7/csv/SAVVI%20Concept%20and%20Logical%20Model%20-%20Use%20Cases.csv",
+        "sha256": "e8550583af0cd7567a97cc51d6f436f0e58fae44926de72a1855fd39a6e2315e",
+        "nonempty_rows": 22,
+        "columns": [
+          "Use Case",
+          "Concepts",
+          "Entities"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "artifacts": [
+    {
+      "bytes": 19767,
+      "path": "core-source-check.json",
+      "sha256": "3f196ae6afd89874d3c6822eba5ec903db8441ef68e742a1c95af28b76064875"
+    },
+    {
+      "bytes": 764891,
+      "path": "okf-bundle.json",
+      "sha256": "41bc88d74709d01e02d371f9b437472fcd0aae44ed405d1e6e64776295301c09"
+    },
+    {
+      "bytes": 424775,
+      "path": "okf-bundle.jsonld",
+      "sha256": "5d7929557e7296230fb1f3553fc9182164b7189b787653f16c32db1bef230d21"
+    },
+    {
+      "bytes": 1290523,
+      "path": "okf-bundle.nq",
+      "sha256": "283ce565fd0939cb3e9194a487a2fcf1f7068e7186a8f2ed8daf354ccd58e0a6"
+    },
+    {
+      "bytes": 430564,
+      "path": "okf-bundle.yamlld",
+      "sha256": "fec53a680222229a45041c9158ead139dab242c35d6d92963e89e91ee7f0437a"
+    },
+    {
+      "bytes": 368737,
+      "path": "okf-relationships.json",
+      "sha256": "4163f7e96a55aa6a685bb970f91b15fe8cb23987d142d2e59dd4480630f6daf2"
+    }
+  ],
+  "assertions": 194,
+  "concepts": 126,
+  "distinct_source_urls": 29,
+  "explorer_revision": "5d8fc2e397ec6ed08692c3bc6294e92d731b0b4b",
+  "okf_version": "0.3",
+  "producer": {
+    "name": "okf-vdf",
+    "version": "0.1.0"
+  },
+  "profile": "urn:okf:vdf:profile:v1",
+  "rdf_sha256": "283ce565fd0939cb3e9194a487a2fcf1f7068e7186a8f2ed8daf354ccd58e0a6",
+  "schema": "vdf-evidence-manifest.v1",
+  "snapshot": "9f1d9dbd33759750196c21c0abeb0575607b0e8e29b82c435b2a99b1908675f9",
+  "version": "0.1.0"
+}
